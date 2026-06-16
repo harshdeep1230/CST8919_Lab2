@@ -1,0 +1,20 @@
+### Test Home Route
+GET http://localhost:5000/
+
+### Test Successful Login
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "username": "admin",
+    "password": "SuperSecret123!"
+}
+
+### Test Failed Login (Repeat this to trigger alerts)
+POST http://localhost:5000/login
+Content-Type: application/json
+
+{
+    "username": "attacker",
+    "password": "wrongpassword"
+}
