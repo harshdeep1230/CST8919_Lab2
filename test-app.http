@@ -1,17 +1,8 @@
-### Test Home Route
-GET http://localhost:5000/
+### Test LIVE Azure App Service Home Route
+GET https://montinorapp-arezbmgagucpcxej.canadacentral-01.azurewebsites.net/
 
-### Test Successful Login
-POST http://localhost:5000/login
-Content-Type: application/json
-
-{
-    "username": "admin",
-    "password": "SuperSecret123!"
-}
-
-### Test Failed Login (Repeat this to trigger alerts)
-POST http://localhost:5000/login
+### Test LIVE Azure App Service Failed Login (Spam this!)
+POST https://montinorapp-arezbmgagucpcxej.canadacentral-01.azurewebsites.net/login
 Content-Type: application/json
 
 {
