@@ -3,7 +3,7 @@
 # Cloud Security Monitoring & Incident Response App (CST8919 Lab 2)
 
 *   **Live App Deployment URL:** `https://montinorapp-arezbmgagucpcxej.canadacentral-01.azurewebsites.net/`
-*   **YouTube Demo Video:** ` *
+*   **YouTube Demo Video:** ` https://youtu.be/-azm6Gi9gF0
 
 ---
 
