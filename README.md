@@ -34,7 +34,7 @@ AppServiceConsoleLogs
 
 ---
 
-## 💭 Lab Reflection
+##  Lab Reflection
 
 ### What I Learned
 
