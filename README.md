@@ -13,7 +13,7 @@
 
 ---
 
-## 🔍 KQL Query & Logic Explanation
+##  KQL Query & Logic Explanation
 
  (KQL) script is executed within the Log Analytics Workspace:
 
